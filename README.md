@@ -5,7 +5,7 @@ with a small machine learning extension. Final project of *Python for Data Scien
 
 ## Team
 - Ahmed Chelaifa
-- <teammate name>
+- Aziz Sfaihi
 
 ## Questions
 - **Main question:** what explains the differences in nightly price between Amsterdam Airbnb listings: location, type of place, or type of host?
