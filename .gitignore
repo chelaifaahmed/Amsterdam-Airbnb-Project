@@ -1,0 +1,8 @@
+# Environment and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Raw data: too large for GitHub (reviews.csv is about 178 MB) and reviews contain personal data
+data/*.csv
+data/*.csv.gz
